@@ -4,4 +4,4 @@ Several pages with info on how to add/style/edit content for the new WAI homepag
 
 * [[Repository Anatomy for individual resources]]
 * [[Preparing Content]]
-* [[Code Snippets]]
+* [[Content Code Snippets]]
