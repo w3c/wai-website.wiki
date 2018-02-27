@@ -4,7 +4,7 @@ _Note: This does not replace specific GitHub issues &mdash; it's just a snapshot
 
 content
 * major - Business Case needs more time with EOWG
-* medium - Training Resource suite link updates (Shawn)
+* medium - Training Resource suite link updates (Shawn took over from EOWG participant)
 * minor - Judy content comments on a couple of easy pages - Shawn can do (nothing needed from others)
 * low priority – Standards Harmonization (Judy)
 
