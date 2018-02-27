@@ -12,6 +12,7 @@ _Note: This does not replace specific GitHub issues &mdash; it's just a snapshot
 * medium?major - browser testing (maybe result in more work for Eric)
 * medium?major  - Michael's comments (some just need fyi reply from Eric &/or Shawn. some need thinking about and maybe re-coding)
 * medium – site-wide footer (Shawn & Eric)
+* minor - w3c blue header? (Shawn first)
 * minor - Judy comment on spacing - Shawn can manage (nothing or one tiny CSS tweak from Eric)
 * ? - comm team input
 * low priority - tutorials in new design (Eric)
