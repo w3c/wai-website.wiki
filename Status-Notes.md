@@ -21,8 +21,9 @@ redirects, links, etc.
 * medium - all content in new design with updated links etc. (largely Eric), updated footers (Shawn), etc.
 * medium - documentation for how to update, etc. (Eric)
 
-date
-* earliest would be 16 April
+dates
+* announce beta 15 March
+* flip switch 16 April
 
 minor issue
 * several edits are waiting for redesign ([2 lists of "Updated for redesign in March, not updated in current site:"](https://www.w3.org/WAI/EO/wiki/EOWG_Current_Projects#Completed) - would prefer not to take time to update them in old site but bummer not to have them updated before CSUN, so might do some if time...
