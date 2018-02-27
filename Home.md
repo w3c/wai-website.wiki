@@ -32,4 +32,4 @@ date
 * earliest would be 16 April
 
 minor issue
-* several edits waiting for redesign - would prefer not to take time to update them in old site but bummer not to have them updated now… (list: https://www.w3.org/WAI/EO/wiki/EOWG_Current_Projects#Completed)
+* several edits are waiting for redesign ([2 "Updated for redesign in March, not updated in current site:" lists](https://www.w3.org/WAI/EO/wiki/EOWG_Current_Projects#Completed) - would prefer not to take time to update them in old site but bummer not to have them updated before CSUN, so might do some if time...
