@@ -41,11 +41,9 @@ Thanks to the many people who contributed to this redesign &mdash; including vis
 * **Charlotte Wise**
 
 Additional contributors and initial commenters:
-* Shadi Abou-Zahra
 * Brent Bakken
 * Liz Benefiel
 * Judy Brewer
-* Michael Cooper
 * Sydney Hardwick
 * Susan Hewitt
 * Laura Keen
