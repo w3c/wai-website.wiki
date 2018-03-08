@@ -23,3 +23,29 @@ We welcome your comments. Please submit any comments on the overall site design 
 ### Issues for your input
 
 If there are issues that we would like more perspectives on, we'll list them here.
+
+## Acknowledgements
+
+Thanks to the many people who contributed to this redesign &mdash; including visual design, project management, usability testing, and more.
+
+**Significant contributors:**
+* **Eric Eggert**
+* **Alicia Frausto**
+* **James Green**
+* **Shawn Lawton Henry**
+* **Charlotte Wise**
+
+Additional contributors and initial commenters:
+* Shadi Abou-Zahra
+* Brent Bakken
+* Liz Benefiel
+* Judy Brewer
+* Michael Cooper
+* Sydney Hardwick
+* Susan Hewitt
+* Laura Keen
+* Anna Belle Leiserson
+* Sharron Rush
+* Norah Sinclair
+* Caleb Watson
+* Participants of the Education and Outreach Working Group (EOWG)
