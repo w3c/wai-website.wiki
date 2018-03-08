@@ -1,6 +1,6 @@
 @@ __TOC__
 
-The WAI website is being redesigned. A "beta" version is available for review and testing in March 2018. WAI beta site: [w3.org/WAI/beta/](https://www.w3.org/WAI/beta/)
+We are redesigning the WAI website w3.org/WAI. A "beta" version is available for review and testing in March 2018. WAI beta site: [w3.org/WAI/beta/](https://www.w3.org/WAI/beta/)
 
 ## Status
 
