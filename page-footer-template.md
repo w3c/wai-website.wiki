@@ -1,4 +1,4 @@
-page footers have different info. here are the different elements:
+page footers have different info. here are the different elements (most pages don't have all of these):
 
 <hr/>
 
