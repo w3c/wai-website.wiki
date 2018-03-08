@@ -4,7 +4,7 @@ The WAI website is being redesigned. A "beta" version is available for review an
 
 ## Status
 
-It is mostly complete, yet we expect a few glitches. There are a few user interface aspects that we are still evaluating, and may change. We have minor visual design iterations planned for the future, particularity to the home page.
+It is mostly complete, yet we expect a few glitches. There are a few user interface aspects that we are still evaluating, and may change. We have minor visual design iterations planned for the future, particularly to the home page.
 
 The information architecture (navigation) is stable. We don't expect changes soon, other than adding new resources.
 
