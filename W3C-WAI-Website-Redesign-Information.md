@@ -1,6 +1,6 @@
 @@ __TOC__
 
-The WAI website is being redesigned. A "beta" version is available for review and testing in March 2018.
+The WAI website is being redesigned. A "beta" version is available for review and testing in March 2018. WAI beta site: [w3.org/WAI/beta/](https://www.w3.org/WAI/beta/)
 
 ## Status
 
@@ -17,7 +17,7 @@ The content will be updated frequently. (The footer of most pages includes the l
 We welcome your comments. Please submit any comments on the overall site design and markup **before 6 April 2018**.
 
 **For comments on the overall site** (visual design, navigation, accessibility, etc.):
-* Create a [new GitHub issue](https://github.com/w3c/wai-website/issues) for each point
+* Create a new [GitHub issue under /w3c/wai-website/issues](https://github.com/w3c/wai-website/issues) for each point
 * If you are not comfortable with GitHub, send [e-mail to wai-site-comments](mailto:wai-site-comments@w3.org)
 
 **For comments on the content**, please use the links under "Help improve this page" on the specific page. We prefer for you to create a new GitHub issue or pull request. If you're not comfortable with GitHub, you can send e-mail.
