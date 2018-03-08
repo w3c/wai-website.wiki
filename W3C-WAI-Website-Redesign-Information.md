@@ -1,4 +1,4 @@
-__TOC__
+@@ __TOC__
 
 The WAI website is being redesigned. A "beta" version is available for review and testing in March 2018.
 
