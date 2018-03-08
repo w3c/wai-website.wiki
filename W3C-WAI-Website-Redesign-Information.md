@@ -4,7 +4,7 @@ The WAI website is being redesigned. A "beta" version is available for review an
 
 ## Status
 
-It is mostly complete, yet we expect a few glitches.
+It is mostly complete, yet we expect a few glitches. There are a few user interface aspects that we are still evaluating, and may change.
 
 The information architecture (navigation) is stable. We don't expect changes soon, other than adding new resources.
 
@@ -21,10 +21,6 @@ We welcome your comments. Please submit any comments on the overall site design 
 * If you are not comfortable with GitHub, send [e-mail to wai-site-comments@w3.org](mailto:wai-site-comments@w3.org)
 
 **For comments on the content**, please use the links under "Help improve this page" on the specific page. We prefer for you to create a new GitHub issue or pull request. If you're not comfortable with GitHub, you can send e-mail.
-
-### Issues for your input
-
-If there are issues that we would like more perspectives on, we'll list them here.
 
 <br/>
 <hr/>
