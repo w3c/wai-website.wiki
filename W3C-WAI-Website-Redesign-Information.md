@@ -40,7 +40,7 @@ Thanks to the many people who contributed to this redesign &mdash; including vis
 * **Shawn Lawton Henry**
 * **Charlotte Wise**
 
-Additional contributors and initial commenters:
+Additional contributors:
 * Brent Bakken
 * Liz Benefiel
 * Judy Brewer
