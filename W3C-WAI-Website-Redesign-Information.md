@@ -1,3 +1,5 @@
+__TOC__
+
 The WAI website is being redesigned. A "beta" version is available for review and testing in March 2018.
 
 ## Status
@@ -23,6 +25,9 @@ We welcome your comments. Please submit any comments on the overall site design 
 ### Issues for your input
 
 If there are issues that we would like more perspectives on, we'll list them here.
+
+<br/>
+<hr/>
 
 ## Acknowledgements
 
