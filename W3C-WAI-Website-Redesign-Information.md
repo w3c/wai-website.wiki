@@ -48,4 +48,5 @@ Additional contributors and initial commenters:
 * Sharron Rush
 * Norah Sinclair
 * Caleb Watson
-* Participants of the Education and Outreach Working Group (EOWG)
+* W3C WAI Education and Outreach Working Group (EOWG) participants
+* W3C Communications Team
