@@ -27,23 +27,25 @@ We welcome your comments. Please submit any comments on the overall site design 
 
 ## Acknowledgements
 
-Thanks to the many people who contributed to this redesign &mdash; including visual design, project management, usability testing, and more.
+Thanks to the many people who contributed to this redesign &mdash; including visual design, usability testing, and more.
+
+**Major contributors:**
+* **Eric Eggert**
+* **Shawn Lawton Henry**
 
 **Significant contributors:**
-* **Eric Eggert**
+* **Brent Bakken**
 * **Alicia Frausto**
 * **James Green**
-* **Shawn Lawton Henry**
+* **Sharron Rush**
 * **Charlotte Wise**
 
 Additional contributors:
-* Brent Bakken
 * Liz Benefiel
 * Judy Brewer
 * Sydney Hardwick
 * Laura Keen
 * Anna Belle Leiserson
-* Sharron Rush
 * Norah Sinclair
 * Caleb Watson
 * W3C WAI Education and Outreach Working Group ([EOWG](https://www.w3.org/WAI/EO)) participants
