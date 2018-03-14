@@ -12,7 +12,7 @@ The content will be updated frequently. (The footer of most pages includes the l
 
 ## Comments
 
-We welcome your comments. Please submit any comments on the overall site design and markup **before 6 April 2018**.
+We welcome your comments. Please submit any comments on the overall site **before 6 April 2018**.
 
 **For comments on the overall site** (user interface, navigation, accessibility, etc.):
 * Create a new [GitHub issue under /w3c/wai-website/issues](https://github.com/w3c/wai-website/issues) for each point
