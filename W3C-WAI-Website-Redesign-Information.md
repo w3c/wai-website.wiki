@@ -60,5 +60,5 @@ Additional contributors:
 * Anna Belle Leiserson
 * Norah Sinclair
 * Caleb Watson
-* W3C WAI Education and Outreach Working Group ([EOWG](https://www.w3.org/WAI/EO)) participants
 * W3C [Comm Team](https://www.w3.org/People/functions/comm)
+* W3C WAI Education and Outreach Working Group ([EOWG](https://www.w3.org/WAI/EO)) participants
