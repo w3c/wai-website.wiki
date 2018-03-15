@@ -1,3 +1,11 @@
+On this page:
+* [Status](https://github.com/w3c/wai-website/wiki/W3C-WAI-Website-Redesign-Information#status)
+   * [Known Issues](https://github.com/w3c/wai-website/wiki/W3C-WAI-Website-Redesign-Information#known-issues)
+* [Comments](https://github.com/w3c/wai-website/wiki/W3C-WAI-Website-Redesign-Information#comments)
+* [Acknowledgements](https://github.com/w3c/wai-website/wiki/W3C-WAI-Website-Redesign-Information#acknowledgements)
+
+***
+
 We are redesigning the WAI website w3.org/WAI. A "beta" version is available for review and testing in March 2018. WAI beta site: [w3.org/WAI/beta/](https://www.w3.org/WAI/beta/)
 
 ## Status
