@@ -14,7 +14,7 @@ The beta is not "stable", that is, we may fix errors and make updates at any tim
 
 It is mostly complete, yet there are some open issues. We are still evaluating a few user interface aspects. For example, the navigation interaction. These might change. We have minor visual design iterations planned, particularly to the home page.
 
-The information architecture and navigation content is stable. We don't expect changes soon, other than adding new resources.
+The information architecture is stable. We don't expect changes soon, other than adding new resources.
 
 The content will be updated frequently. (The footer of most pages includes the last updated date.)
 
