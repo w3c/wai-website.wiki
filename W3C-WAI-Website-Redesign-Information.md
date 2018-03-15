@@ -10,6 +10,11 @@ The information architecture and navigation is stable. We don't expect changes s
 
 The content will be updated frequently. (The footer of most pages includes the last updated date.)
 
+### Known Issues
+
+* Layout is not working well in some versions of Internet Explorer.
+* Some pages don't have content yet, including those listed on the home page after "See what we have for you: Get Resources for…"
+
 ## Comments
 
 We welcome your comments. Please submit any comments on the overall site **before 6 April 2018**.
