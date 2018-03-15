@@ -38,7 +38,7 @@ We welcome your comments. Please submit any comments on the overall site **befor
 
 ## Acknowledgements
 
-Thanks to the many people who contributed to this redesign &mdash; including visual design, usability testing, and more.
+Thanks to everyone who contributed to this redesign &mdash; including visual design, usability testing, and more.
 
 **Major contributors:**
 * **Eric Eggert**
