@@ -21,7 +21,7 @@ The content will be updated frequently. (The footer of most pages includes the l
 ### Known Issues
 
 * Layout is not working well in some versions of Internet Explorer.
-* Some pages don't have content yet, including those listed on the home page after "See what we have for you: Get Resources for…"
+* A few pages don't have content yet, including those listed on the home page after "See what we have for you: Get Resources for…"
 
 ## Comments
 
