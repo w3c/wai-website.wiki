@@ -12,7 +12,7 @@ We are redesigning the WAI website w3.org/WAI. A "beta" version is available for
 
 The beta is not "stable", that is, we may fix errors and make updates at any time.
 
-It is mostly complete, yet there are some open issues. We are still evaluating a few user interface aspects. For example, the navigation interaction. These might change. We have minor visual design iterations planned, particularly to the home page.
+It is mostly complete, yet there are some open issues. We are still evaluating a few user interface aspects. For example, the navigation interaction and the clickable affordance of the W3C, WAI, and You tiles. These might change. We have minor visual design iterations planned, particularly to the home page.
 
 The information architecture is stable. We don't expect changes soon, other than adding new resources.
 
