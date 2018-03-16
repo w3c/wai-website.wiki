@@ -22,7 +22,7 @@ The content will be updated frequently. (The footer of most pages includes the l
 
 * Layout is not working well in some versions of Internet Explorer.
 * Some links go to the existing WAI website, not the beta page.
-* mobile horizontal screen shot https://twitter.com/telmiger/status/974369493525975040
+* "break points" and mobile horizontal display
 
 ## Comments
 
