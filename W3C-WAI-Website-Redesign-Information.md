@@ -1,5 +1,6 @@
 On this page:
 * [Status](https://github.com/w3c/wai-website/wiki/W3C-WAI-Website-Redesign-Information#status)
+   * [Planned Changes](https://github.com/w3c/wai-website/wiki/W3C-WAI-Website-Redesign-Information#planned-changes)
    * [Known Issues](https://github.com/w3c/wai-website/wiki/W3C-WAI-Website-Redesign-Information#known-issues)
 * [Comments](https://github.com/w3c/wai-website/wiki/W3C-WAI-Website-Redesign-Information#comments)
 * [Acknowledgements](https://github.com/w3c/wai-website/wiki/W3C-WAI-Website-Redesign-Information#acknowledgements)
