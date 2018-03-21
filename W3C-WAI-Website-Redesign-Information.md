@@ -12,17 +12,23 @@ We are redesigning the WAI website w3.org/WAI. A "beta" version is available for
 
 The beta is not "stable", that is, we may fix errors and make updates at any time.
 
-It is mostly complete, yet there are some open issues. We are still evaluating a few user interface aspects. For example, the navigation interaction and the clickable affordance of the W3C, WAI, and You tiles. These might change. We have minor visual design iterations planned, particularly to the home page.
+It is mostly complete, yet there are some open issues. We are still evaluating a few user interface aspects. We have minor visual design iterations planned, particularly to the home page.
 
 The information architecture is stable. We don't expect changes soon, other than adding new resources.
 
 The content will be updated frequently. (The footer of most pages includes the last updated date.)
+
+### Planned Changes
+* Header area navigation won't have any fly-out/down "mega" menu. Secondary navigation will be in the page (left column visually).
+* Home page: "W3C, WAI, You" visual treatment tweaked to be one information block, without clickable affordance.
+* Header navigation will be darker background, providing more distinction from the rest of the header. 
 
 ### Known Issues
 
 * Layout is not working well in some versions of Internet Explorer.
 * Some links go to the existing WAI website, not the beta page.
 * "breakpoints" and mobile horizontal display
+* Some footers not updated.
 
 ## Comments
 
