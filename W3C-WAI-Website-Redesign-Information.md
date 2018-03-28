@@ -29,7 +29,7 @@ The content will be updated frequently. (The footer of most pages includes the l
 
 * Layout is not working well in some versions of Internet Explorer.
 * Some links go to the existing WAI website, not the beta page.
-* "breakpoints" and mobile horizontal display
+* "breakpoints" and mobile horizontal display.
 * Some footers not updated.
 
 ## Comments
