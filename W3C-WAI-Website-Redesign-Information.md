@@ -22,7 +22,8 @@ The content will be updated frequently. (The footer of most pages includes the l
 ### Planned Changes
 * Header area navigation won't have any fly-out/down "mega" menu. Secondary navigation will be in the page (left column visually).
 * Home page: "W3C, WAI, You" visual treatment tweaked to be one information block, without clickable affordance.
-* Header navigation will be darker background, providing more distinction from the rest of the header. 
+* Header navigation will be darker background, providing more distinction from the rest of the header.
+* Header tweaks: tagline closer to W3C WAI; all caps -> headline style.
 
 ### Known Issues
 
