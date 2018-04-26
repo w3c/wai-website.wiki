@@ -28,13 +28,14 @@ The content will be updated frequently. (The footer of most pages includes the l
 ### Known Issues
 
 * Layout is not working well in some versions of Internet Explorer.
+* [expand-collapse buttons bug](https://github.com/w3c/wai-website/issues/32 )
 * Some links go to the existing WAI website, not the beta page.
 * "breakpoints" and mobile horizontal display.
 * Some footers not updated.
 
 ## Comments
 
-We welcome your comments. Please submit any comments on the overall site **before 6 April 2018**.
+The comment deadline was 6 April 2018. We will address any new comments as soon as we can prioritize them.
 
 **For comments on the overall site** (user interface, navigation, accessibility, etc.):
 * Create a new [GitHub issue under /w3c/wai-website/issues](https://github.com/w3c/wai-website/issues) for each point
