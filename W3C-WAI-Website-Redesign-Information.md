@@ -7,31 +7,29 @@ On this page:
 
 ***
 
-We are redesigning the WAI website w3.org/WAI. A "beta" version is available for review and testing in March 2018. WAI beta site:<br/>**[w3.org/WAI/beta/](https://www.w3.org/WAI/beta/)**
+We are redesigning the WAI website w3.org/WAI. A "beta" version is available for you to use now. WAI beta site:<br/>**[w3.org/WAI/beta/](https://www.w3.org/WAI/beta/)**
 
 ## Status
 
+_Updated 27 April 2018_
+
 The beta is not "stable", that is, we may fix errors and make updates at any time.
 
-It is mostly complete, yet there are some open issues. We are still evaluating a few user interface aspects. We have minor visual design iterations planned, particularly to the home page.
+It is mostly complete, yet there are some open issues. We have minor visual design iterations planned, particularly to the home page.
 
-The information architecture is stable. We don't expect changes soon, other than adding new resources.
+The information architecture is stable. We don't expect changes soon (beyond what's listed under Planned Changes below), other than adding new resources.
 
 The content will be updated frequently. (The footer of most pages includes the last updated date.)
 
 ### Planned Changes
-* Header area navigation won't have any fly-out/down "mega" menu. Secondary navigation will be in the page (left column visually).
-* Home page: "W3C, WAI, You" visual treatment tweaked to be one information block, without clickable affordance.
-* Header navigation will be darker background, providing more distinction from the rest of the header.
-* Header tweaks: tagline closer to W3C WAI; all caps -> headline style.
+* Add Overview pages for Planning & Policies, Design & Develop, Teach & Advocate (like [Evaluating Web Accessibility Overview](https://w3c.github.io/wai-website/test-evaluate/) and [W3C Accessibility Standards Overview
+](https://w3c.github.io/wai-website/standards-guidelines/)). These are what you will get when you click that category in the main nav.
 
 ### Known Issues
 
 * Layout is not working well in some versions of Internet Explorer.
-* [expand-collapse buttons bug](https://github.com/w3c/wai-website/issues/32 )
-* Some links go to the existing WAI website, not the beta page.
-* "breakpoints" and mobile horizontal display.
-* Some footers not updated.
+* [expand-collapse buttons bug](https://github.com/w3c/wai-website/issues/32)
+* On home page, Standards/Guidelines in main nav is highlighted.
 
 ## Comments
 
@@ -41,7 +39,7 @@ The comment deadline was 6 April 2018. We will address any new comments as soon 
 * Create a new [GitHub issue under /w3c/wai-website/issues](https://github.com/w3c/wai-website/issues) for each point
 * If you are not comfortable with GitHub, send [e-mail to wai-site-comments@w3.org](mailto:wai-site-comments@w3.org)
 
-**For comments on the content**, please use the links under "Help improve this page" on the specific page. We prefer for you to create a new GitHub issue or pull request. If you're not comfortable with GitHub, you can send e-mail.
+**For comments on the content**, please use the links under "Help improve this page" on the specific page. We prefer for you to create a new GitHub issue or pull request. If you're not comfortable with GitHub, you can send e-mail to the link on that page.
 
 <br/>
 <hr/>
