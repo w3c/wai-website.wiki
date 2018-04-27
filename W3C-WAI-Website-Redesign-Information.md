@@ -31,7 +31,7 @@ The content will be updated frequently. (The footer of most pages includes the l
 
 * Layout is not working well in some versions of Internet Explorer.
 * [expand-collapse buttons bug](https://github.com/w3c/wai-website/issues/32)
-* On home page, Standards/Guidelines in main nav is highlighted.
+* On home page, Standards/Guidelines in main nav is underlined.
 
 ## Comments
 
