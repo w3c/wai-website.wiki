@@ -24,6 +24,8 @@ The content will be updated frequently. (The footer of most pages includes the l
 ### Planned Changes
 * Add Overview pages for Planning & Policies, Design & Develop, Teach & Advocate (like [Evaluating Web Accessibility Overview](https://w3c.github.io/wai-website/test-evaluate/) and [W3C Accessibility Standards Overview
 ](https://w3c.github.io/wai-website/standards-guidelines/)). These are what you will get when you click that category in the main nav.
+* Fix nav & intro pages for EARL & ACT.
+* Update home page content.
 
 ### Known Issues
 
