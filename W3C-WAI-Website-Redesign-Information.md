@@ -22,8 +22,7 @@ The information architecture is stable. We don't expect changes soon (beyond wha
 The content will be updated frequently. (The footer of most pages includes the last updated date.)
 
 ### Planned Changes
-* Add Overview pages for Planning & Policies, Design & Develop, Teach & Advocate (like [Evaluating Web Accessibility Overview](https://w3c.github.io/wai-website/test-evaluate/) and [W3C Accessibility Standards Overview
-](https://w3c.github.io/wai-website/standards-guidelines/)). These are what you will get when you click that category in the main nav.
+* Add Overview pages for [Planning & Policies](https://w3c.github.io/wai-plan-policies-overview/plan/), [Design & Develop](https://w3c.github.io/wai-design-develop-overview/design-develop/), [Teach & Advocate](https://w3c.github.io/wai-teach-advocate-overview/teach-advocate/). These are what you will get when you click that category in the main nav.
 * Fix nav & intro pages for EARL & ACT.
 * Update home page content.
 
