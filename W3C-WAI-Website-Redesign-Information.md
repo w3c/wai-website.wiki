@@ -7,30 +7,23 @@ On this page:
 
 ***
 
-We are redesigning the WAI website w3.org/WAI. A "beta" version is available for you to use now. WAI beta site:<br/>**[w3.org/WAI/beta/](https://www.w3.org/WAI/beta/)**
-
 ## Status
 
-_Updated 27 April 2018_
+_Updated 3 May 2018_
 
-The beta is not "stable", that is, we may fix errors and make updates at any time.
+We are redesigning the WAI website w3.org/WAI. A "beta" version is available for you to use now. WAI beta site:<br/>**[w3.org/WAI/beta/](https://www.w3.org/WAI/beta/)**
 
-It is mostly complete, yet there are some open issues. We have minor visual design iterations planned, particularly to the home page.
+**We encourage you to use the beta now to get familiar with it**. We expect to replace the existing WAI website in May. 
 
-The information architecture is stable. We don't expect changes soon (beyond what's listed under Planned Changes below), other than adding new resources.
-
-The content will be updated frequently. (The footer of most pages includes the last updated date.)
+The beta is not "stable", that is, we may fix errors and make updates at any time. It is mostly complete, yet there are some minor open issues. We have visual design iterations planned, particularly to the home page.
 
 ### Planned Changes
-* Add Overview pages for [Planning & Policies](https://w3c.github.io/wai-plan-policies-overview/plan/), [Design & Develop](https://w3c.github.io/wai-design-develop-overview/design-develop/), [Teach & Advocate](https://w3c.github.io/wai-teach-advocate-overview/teach-advocate/). These are what you will get when you click that category in the main nav.
 * Fix nav & intro pages for EARL & ACT.
 * Update home page content.
+* Visual design enhancements.
 
 ### Known Issues
-
-* Layout is not working well in some versions of Internet Explorer.
 * [expand-collapse buttons bug](https://github.com/w3c/wai-website/issues/32)
-* On home page, Standards/Guidelines in main nav is underlined.
 
 ## Comments
 
