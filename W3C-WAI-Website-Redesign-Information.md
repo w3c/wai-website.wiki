@@ -11,7 +11,7 @@ On this page:
 
 _Updated 3 May 2018_
 
-We are redesigning the WAI website w3.org/WAI. A "beta" version is available for you to use now. WAI beta site:<br/>**[w3.org/WAI/beta/](https://www.w3.org/WAI/beta/)**
+We are redesigning the WAI website w3.org/WAI. A "beta" version is available at:<br/>**[w3.org/WAI/beta/](https://www.w3.org/WAI/beta/)**
 
 **We encourage you to use the beta now to get familiar with it**. We expect to replace the existing WAI website in May. 
 
