@@ -18,8 +18,8 @@ We are redesigning the WAI website w3.org/WAI. A "beta" version is available for
 The beta is not "stable", that is, we may fix errors and make updates at any time. It is mostly complete, yet there are some minor open issues. We have visual design iterations planned, particularly to the home page.
 
 ### Planned Changes
-* Fix nav & intro pages for EARL & ACT.
 * Update home page content.
+* Fix nav & intro pages for EARL & ACT.
 * Visual design enhancements.
 
 ### Known Issues
