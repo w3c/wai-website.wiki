@@ -9,25 +9,19 @@ On this page:
 
 ## Status
 
-_Updated 3 May 2018_
+_Updated 10 May 2018_
 
 We are redesigning the WAI website w3.org/WAI. A "beta" version is available at:<br/>**[w3.org/WAI/beta/](https://www.w3.org/WAI/beta/)**
 
 **We encourage you to use the beta now to get familiar with it**. We expect to replace the existing WAI website in May. 
 
-The beta is not "stable", that is, we may fix errors and make updates at any time. It is mostly complete, yet there are some minor open issues. We have visual design iterations planned, particularly to the home page.
-
 ### Planned Changes
-* Update home page content.
-* Fix nav & intro pages for EARL & ACT.
-* Visual design enhancements.
+* Visual design enhancements - more graphics, more color.
 
 ### Known Issues
-* [expand-collapse buttons bug](https://github.com/w3c/wai-website/issues/32)
+* [expand-collapse buttons in NVDA](https://github.com/w3c/wai-website/issues/32)
 
 ## Comments
-
-The comment deadline was 6 April 2018. We will address any new comments as soon as we can prioritize them.
 
 **For comments on the overall site** (user interface, navigation, accessibility, etc.):
 * Create a new [GitHub issue under /w3c/wai-website/issues](https://github.com/w3c/wai-website/issues) for each point
