@@ -1,25 +1,20 @@
 On this page:
-* [Status](https://github.com/w3c/wai-website/wiki/W3C-WAI-Website-Redesign-Information#status)
-   * [Planned Changes](https://github.com/w3c/wai-website/wiki/W3C-WAI-Website-Redesign-Information#planned-changes)
-   * [Known Issues](https://github.com/w3c/wai-website/wiki/W3C-WAI-Website-Redesign-Information#known-issues)
+* [Planned Changes and Known Issues](https://github.com/w3c/wai-website/wiki/W3C-WAI-Website-Redesign-Information#planned-changes-and-known-issues)
 * [Comments](https://github.com/w3c/wai-website/wiki/W3C-WAI-Website-Redesign-Information#comments)
 * [Acknowledgements](https://github.com/w3c/wai-website/wiki/W3C-WAI-Website-Redesign-Information#acknowledgements)
 
 ***
 
-## Status
-
-_Updated 10 May 2018_
+_Updated 9 May 2018_
 
 We are redesigning the WAI website w3.org/WAI. A "beta" version is available at:<br/>**[w3.org/WAI/beta/](https://www.w3.org/WAI/beta/)**
 
 **We encourage you to use the beta now to get familiar with it**. We expect to replace the existing WAI website in May. 
 
-### Planned Changes
-* Visual design enhancements - more graphics, more color.
-
-### Known Issues
-* [expand-collapse buttons in NVDA](https://github.com/w3c/wai-website/issues/32)
+## Planned Changes and Known Issues
+* Planned change: Visual design enhancements - more graphics, more color.
+* Known issue: [expand-collapse buttons in NVDA](https://github.com/w3c/wai-website/issues/32)
+* Several minor tweaks listed as [Issues in GitHub](https://github.com/w3c/wai-website/issues)
 
 ## Comments
 
@@ -29,7 +24,6 @@ We are redesigning the WAI website w3.org/WAI. A "beta" version is available at:
 
 **For comments on the content**, please use the links under "Help improve this page" on the specific page. We prefer for you to create a new GitHub issue or pull request. If you're not comfortable with GitHub, you can send e-mail to the link on that page.
 
-<br/>
 <hr/>
 
 ## Acknowledgements
