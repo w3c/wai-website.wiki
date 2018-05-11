@@ -14,6 +14,7 @@ Much of the content is revised. We plan to revise more content in the coming mon
 
 ## Planned Changes and Known Issues
 * Planned change: Visual design enhancements - more graphics, more color.
+* Known issue: Some pages in the old design do not redirect to the new design. (Some are not in the new design, and we'll be adding information on those.)
 * Known issue: [expand-collapse buttons in NVDA](https://github.com/w3c/wai-website/issues/32)
 * Several minor tweaks listed as [Issues in GitHub](https://github.com/w3c/wai-website/issues)
 
