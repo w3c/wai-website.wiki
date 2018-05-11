@@ -1,6 +1,6 @@
 On this page:
 * [Planned Changes and Known Issues](https://github.com/w3c/wai-website/wiki/W3C-WAI-Website-Redesign-Information#planned-changes-and-known-issues)
-* [Comments](https://github.com/w3c/wai-website/wiki/W3C-WAI-Website-Redesign-Information#comments)
+* [How to Comment](https://github.com/w3c/wai-website/wiki/W3C-WAI-Website-Redesign-Information#comments)
 * [Acknowledgements](https://github.com/w3c/wai-website/wiki/W3C-WAI-Website-Redesign-Information#acknowledgements)
 
 ***
@@ -10,7 +10,7 @@ On this page:
 * Known issue: [expand-collapse buttons in NVDA](https://github.com/w3c/wai-website/issues/32)
 * Several minor tweaks listed as [Issues in GitHub](https://github.com/w3c/wai-website/issues)
 
-## Comments
+## How to Comment
 
 **For comments on the overall site** (user interface, navigation, accessibility, etc.):
 * Create a new [GitHub issue under /w3c/wai-website/issues](https://github.com/w3c/wai-website/issues) for each point
