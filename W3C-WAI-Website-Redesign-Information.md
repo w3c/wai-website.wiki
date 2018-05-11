@@ -5,6 +5,13 @@ On this page:
 
 ***
 
+The redesigned **[W3C WAI website](https://www.w3.org/WAI/)** makes it easier to get information to help you improve web accessibility. The visual design, information architecture, navigation, and overall user experience is all new.
+
+Much of the content is revised. We plan to revise more content in the coming months.
+
+The redesign makes it easier to skim pages, read content, find specific information, and discover new resources.
+It's also easier for the community to be involved in improving resources.
+
 ## Planned Changes and Known Issues
 * Planned change: Visual design enhancements - more graphics, more color.
 * Known issue: [expand-collapse buttons in NVDA](https://github.com/w3c/wai-website/issues/32)
