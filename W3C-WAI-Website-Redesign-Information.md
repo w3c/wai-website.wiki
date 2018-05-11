@@ -5,12 +5,6 @@ On this page:
 
 ***
 
-_Updated 9 May 2018_
-
-We are redesigning the WAI website w3.org/WAI. A "beta" version is available at:<br/>**[w3.org/WAI/beta/](https://www.w3.org/WAI/beta/)**
-
-**We encourage you to use the beta now to get familiar with it**. We expect to replace the existing WAI website in May. 
-
 ## Planned Changes and Known Issues
 * Planned change: Visual design enhancements - more graphics, more color.
 * Known issue: [expand-collapse buttons in NVDA](https://github.com/w3c/wai-website/issues/32)
