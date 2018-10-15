@@ -1,3 +1,5 @@
+# Web Accessibility -> Digital Accessibility
+
 ## Considerations
 ### Pros for web -> digital
 * WCAG is increasingly being adopted for non-web ICT. WAI published [WCAG2ICT]( https://www.w3.org/WAI/standards-guidelines/wcag/non-web-ict/). EN 301 549 adopted WCAG for web content, electronic documents, and non-web software, such as native mobile apps.
