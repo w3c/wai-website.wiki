@@ -1,5 +1,7 @@
 # Web Accessibility -> Digital Accessibility
 
+**The question: _Do we want to change to "digital accessibility" in some supporting resources?_**
+
 ## Considerations
 ### Pros for web -> digital
 * WCAG is increasingly being adopted for non-web ICT. WAI published [WCAG2ICT]( https://www.w3.org/WAI/standards-guidelines/wcag/non-web-ict/). EN 301 549 adopted WCAG for web content, electronic documents, and non-web software, such as native mobile apps.
@@ -62,9 +64,3 @@ or
 * W3C Accessibility Standards Overview
 * WCAG Overview
 * Web Accessibility Tutorials -- ? probably leave because much of the content is very specific to web.
-
-## Other places
-* tagline: "Strategies, standards, resources to make the Web accessible to people with disabilities" (long form: "Strategies, standards, and supporting resources to make the Web accessible to people with disabilities.")
--> Strategies, standards, resources to make digital technology accessible to people with disabilities [OK?]
--> Strategies, standards, resources to make technology accessible to people with disabilities [probably not because just "technology " includes hardware.]
-* [About W3C WAI](https://www.w3.org/WAI/about/) -- @@ need to think about web usage throughout this page and the pages it…
