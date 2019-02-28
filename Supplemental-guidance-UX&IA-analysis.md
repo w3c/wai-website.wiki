@@ -35,7 +35,7 @@
 
 ### COGA
 * Situation: Many of the good practices for COGA do not fit into WCAG SCs.
-* Message: WAI has been working on COGA issues for XX years. WAI is currently focusing that work on providing:
+* Message: Many COGA user needs are addressed in WCAG; some are not. (WAI has been working on COGA issues for XX years.) WAI is currently focusing that work on providing:
    * "Supplemental Guidance" to go along with WCAG
     * Potential additional requirements (success criteria) in future versions of WCAG 2
    * Input into future accessibility guidelines (Sliver)
