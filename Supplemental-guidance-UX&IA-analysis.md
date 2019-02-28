@@ -12,7 +12,7 @@
    * Is cognitive accessibility covered in WCAG? What is W3C WAI doing around cognitive and learning disabilities?
 * …
 
-## Specific User Groups – situation, primary message, landing page
+## Landing Pages for Specific User Groups
 
 ### Mobile Accessibility
 * Situation: People were/are looking for mobile accessibility guidelines/standards (and tempted to write their own).
@@ -30,7 +30,7 @@
 * [Developing Websites for Older People: How Web Content Accessibility Guidelines (WCAG) 2.0 Applies](https://www.w3.org/WAI/older-users/developing/) provides specific SCs and Techniques that particularly address older users' needs – both as evidence for the primary message and as a tool for designers, developers, etc. [In the WAI website IA, this is currently a sub-page under Accessibility Fundamentals > Older Users, yet it probably would be better under "Design & Develop".]
 * [Summary of Impact and Prevalence](https://www.w3.org/WAI/older-users/literature/#summary) is data to help the business case for why it's important to address older user needs. [fyi, was in a presentation in old site, and we temporarily moved to Lit Rev overview since presentations are not in the new site yet.]
 
-### Cognitive and learning disabilities
+### COGA
 * Situation: Many of the good practices for COGA do not fit into WCAG SCs.
 * Message: WAI has been working on COGA issues for XX years. WAI is currently focusing that work on providing:
    * "Supplemental Guidance" to go along with WCAG
@@ -38,7 +38,7 @@
    * Input into future accessibility guidelines (Sliver)
 * Proposal: Create an overview page at w3.org/wai/cognitive. To-be-determined is whether in the IA it's under Accessibility Fundamentals or Standards/Guidelines &mdash; [current draft](https://deploy-preview-1--wai-cognitive.netlify.com/cognitive/) has more Standards/Guidelines approach like [Mobile Accessibility page](https://www.w3.org/WAI/standards-guidelines/mobile/) 
 
-### Low vision
+### Low Vision
 * Situation: Different from COGA & older users & mobile.
    * Lots is already covered in WCAG 2;<br>lots needs to be done at user agent level and so will never fit in WCAG; <br>some content-level info is better as "supplemental guidance" (&/or advisory techniques) rather than trying to squeeze into WCAG SCs.
    * Whereas a significant number of people are looking for mobile accessibility and cognitive accessibility information, not sure that people are looking for specific information on low vision accessibility more than other specific types of disabilities (blindness, Deaf, motor, etc.).
