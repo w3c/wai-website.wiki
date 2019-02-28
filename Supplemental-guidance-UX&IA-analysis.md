@@ -12,6 +12,8 @@
    * Is cognitive accessibility covered in WCAG? What is W3C WAI doing around cognitive and learning disabilities?
 * …
 
+## Big Picture Straw Proposal @@
+
 ## Landing Pages for Specific User Groups
 
 ### Mobile Accessibility
@@ -21,7 +23,7 @@
        * "Supplemental Guidance" to go along with WCAG _[is this true?]_
        * Potential additional requirements (success criteria) in future versions of WCAG 2
        * Input into future accessibility guidelines (Sliver)
-* Resource: [Mobile Accessibility at W3C](https://www.w3.org/WAI/standards-guidelines/mobile/) is overview page that conveys that primary message. _(URI used to be w3.org/wai/mobile and we might want to go back to that.)_
+* Resource: [Mobile Accessibility at W3C](https://www.w3.org/WAI/standards-guidelines/mobile/) is overview page that conveys that primary message. ([Mobile Requirements Analysis](https://github.com/w3c/wai-eo-mobile/wiki/Requirements-Analysis)) _(URI used to be w3.org/wai/mobile and we might want to go back to that.)_
 
 ### Older Users
 * Situation: People were developing their own guidance for older users.
@@ -37,7 +39,7 @@
    * "Supplemental Guidance" to go along with WCAG
     * Potential additional requirements (success criteria) in future versions of WCAG 2
    * Input into future accessibility guidelines (Sliver)
-* Resource: Cognitive Accessibility at W3C [latest draft](https://deploy-preview-1--wai-cognitive.netlify.com/cognitive/) point-to-able URI: https://www.w3.org/WAI/cognitive/
+* Resource: Cognitive Accessibility at W3C [latest draft](https://deploy-preview-1--wai-cognitive.netlify.com/cognitive/) , ([COGA Requirements Analysis](https://github.com/w3c/wai-cognitive/wiki/Landing-Page-Requirements-Analysis)), point-to-able URI: https://www.w3.org/WAI/cognitive/
 
 ### Low Vision
 * Situation: Different from COGA & older users & mobile.
