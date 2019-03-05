@@ -12,7 +12,9 @@
    * Is cognitive accessibility covered in WCAG? What is W3C WAI doing around cognitive and learning disabilities?
 * …
 
-## Big Picture Straw Proposal @@
+## Big Picture...
+
+ @@ lots coming . . .
 
 ## Landing Pages for Specific User Groups
 
