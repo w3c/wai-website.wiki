@@ -1,6 +1,18 @@
 This is a _draft_ list of **possibilities**. Anyone is welcome to add ideas.
 
-## other page link icons
+Background WAI graphics:
+* Some old-style images [in components](https://www.w3.org/WAI/fundamentals/components/)
+* Some new-style images [in bcase](https://www.w3.org/WAI/business-case/)
+* WAI color palette [@@link]
+
+## W3C - spec stack _(Judy)_
+
+**Level: high<br>**
+**Priority: high**
+
+[spec stack](https://www.w3.org/2004/10/RecsFigure-Smaller.png) &mdash; Update content and fix accessibility.
+
+## WAI website - other page link icons _(shawn)_
 
 **Level: easy<br>**
 **Priority: high-medium**
@@ -9,7 +21,7 @@ Previously had icons indicating links off the WAI main site (e.g., to /TR/ pages
 
 Existing design spec [@@link], [example in Glance](https://www.w3.org/WAI/standards-guidelines/wcag/glance/)
 
-## components
+## WAI - components _(shawn)_
 
 **Level: complex<br>**
 **Priority: ?**
@@ -17,8 +29,3 @@ Existing design spec [@@link], [example in Glance](https://www.w3.org/WAI/standa
 Possibly update the [components images](https://www.w3.org/WAI/fundamentals/components/).
 * They have recognition, so possibly not want to re-do them?
 * Content & user agents & authoring tools are no longer so clearly distinct - so possibly don't even want those same images -- but not keen to open up that issue right now.
-
-## Background:
-* Some old-style images [in components](https://www.w3.org/WAI/fundamentals/components/)
-* Some new-style images [in bcase](https://www.w3.org/WAI/business-case/)
-* WAI color palette [@@link]
