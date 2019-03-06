@@ -21,7 +21,7 @@ Contact: Shawn
 
 Previously had icons indicating links off the WAI main site (e.g., to /TR/ pages), and links off the W3C site. They were kinda ugly. [@@link to them] Current design ones are way too strong. Need to decide if we still want both indications (and also what the alt text is).
 
-Existing design spec [@@link], [example in Glance](https://www.w3.org/WAI/standards-guidelines/wcag/glance/)
+Existing design spec [@@link]
 
 ## WAI - components
 
