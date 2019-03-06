@@ -30,5 +30,6 @@ Existing design spec [@@link], [example in Glance](https://www.w3.org/WAI/standa
 Contact: Shawn
 
 Possibly update the [components images](https://www.w3.org/WAI/fundamentals/components/).
-* They have recognition, so possibly not want to re-do them?
-* Content & user agents & authoring tools are no longer so clearly distinct - so possibly don't even want those same images -- but not keen to open up that issue right now.
+* Visual style old and not match new website.
+* They do have recognition, and that should be considered.
+* Content & user agents & authoring tools are no longer so clearly distinct - so possibly don't even want those same images. _(SLH: not keen to open up that issue right now)_
