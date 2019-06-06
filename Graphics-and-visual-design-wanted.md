@@ -23,15 +23,14 @@ Contact: Judy
 ## WAI - components
 
 **Level: complex**<br>
-**Priority: ?**<br>
+**Priority: ?low**<br>
 Contact: Shawn
 
-Note: Volunteer made these into SVG, who is self-identified non-expert in graphics or SVG. Would be good to have QA check and maybe polishing.
-
-Possibly update the [components images](https://www.w3.org/WAI/fundamentals/components/).
-* Visual style old and not match new website.
-* They do have recognition, and that should be considered.
-* Content & user agents & authoring tools are no longer so clearly distinct - so possibly don't even want those same images. _(SLH: not keen to open up that issue right now)_
+Consider updating the [components images](https://www.w3.org/WAI/fundamentals/components/).
+* That visual style is old and doesn't match the new website.
+* The image information itself is out-dated: Content & user agents & authoring tools are no longer so clearly distinct &mdash; so probably we don't even want those same images. Opening this up would be a time- and resource-consuming venture. _(SLH not keen seeing that as a priority right now)_
+* They do have some recognition, and that should be considered.
+* Note: Volunteer made these into SVG in June 2019, who is self-identified non-expert in graphics or SVG. Would be good to have QA check and maybe polishing.
 
 ## WAI - misc site images
 
