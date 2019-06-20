@@ -10,7 +10,7 @@ Background WAI graphics:
 **Priority: medium-high**<br>
 Contact: Shawn
 
-For [new media resource](https://deploy-preview-7--wai-media-guide.netlify.com/design-develop/media/), develop conceptual images for each element (captions, transcript, etc.) -- like [business case](https://www.w3.org/WAI/business-case/) and [planning & managing](https://www.w3.org/WAI/planning-and-managing/) and tips pages.
+For [new media resource](https://wai-media-guide.netlify.com/design-develop/media/), develop conceptual images for each element (captions, transcript, etc.) and a few others listed in 2 comments of [conceptual images representing elements and other images...](https://github.com/w3c/wai-media-guide/issues/9)
 
 ## W3C - spec stack
 
