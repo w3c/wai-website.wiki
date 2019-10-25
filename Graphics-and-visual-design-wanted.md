@@ -5,10 +5,19 @@ Background:
 * Some new-style images [in bcase](https://www.w3.org/WAI/business-case/) and [in media resource]( https://www.w3.org/WAI/media/av/#how-to-make-audio-and-video-accessible)
 * Some old-style images [in components](https://www.w3.org/WAI/fundamentals/components/)
 
-## WAI – accessibility icon set
+## W3Cx Web Accessibility Intro course MOOC
 **Effort: medium**<br>
+**Priority: high**<br>
+Contact: Shawn<br>
+Status: In-progress
+
+[Comm/Tanya W3Cx WA request](https://lists.w3.org/Archives/Team/w3t-comm/2019Oct/0153.html)
+
+## WAI – accessibility icon set
+**Effort: medium-low**<br>
 **Priority: medium**<br>
-Contact: Shawn
+Contact: Shawn<br>
+Status: In-progress
 
 [Comm/Tanya icon set request](https://lists.w3.org/Archives/Team/w3t-comm/2019Oct/0179.html)
 
