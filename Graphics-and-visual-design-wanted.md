@@ -3,7 +3,7 @@ This is a _draft_ list of **possibilities**. Anyone is welcome to add ideas, or 
 Background:
 * Some new-style images [in bcase](https://www.w3.org/WAI/business-case/)
 * Some old-style images [in components](https://www.w3.org/WAI/fundamentals/components/)
-* WAI color palette [@@link]
+* [WAI color palette](https://wai-website-theme.netlify.com/components/colors/)
 
 ## WAI - new media resource
 **Effort: medium**<br>
