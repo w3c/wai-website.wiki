@@ -21,7 +21,9 @@ Status: In-progress
 
 [Comm/Tanya icon set request](https://lists.w3.org/Archives/Team/w3t-comm/2019Oct/0179.html)
 
-## W3C - spec stack
+## W3C-wide images
+
+### W3C spec stack
 
 **Effort: high** (requires getting updated data. potentially lots of reviewers)<br>
 **Priority: high** (to Judy)<br>
@@ -29,7 +31,7 @@ Contact: Judy
 
 [spec stack](https://www.w3.org/2004/10/RecsFigure-Smaller.png) &mdash; Update content and fix accessibility.
 
-## W3C – rainbow
+### W3C – rainbow
 Contact: Judy
 
 ## WAI - components
