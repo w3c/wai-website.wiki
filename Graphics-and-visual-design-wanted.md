@@ -1,16 +1,16 @@
 This is a _draft_ list of **possibilities**. Anyone is welcome to add ideas, or send them to Shawn to add.
 
 Background:
-* Some new-style images [in bcase](https://www.w3.org/WAI/business-case/)
-* Some old-style images [in components](https://www.w3.org/WAI/fundamentals/components/)
 * [WAI color palette](https://wai-website-theme.netlify.com/components/colors/)
+* Some new-style images [in bcase](https://www.w3.org/WAI/business-case/) and [in media resource]( https://www.w3.org/WAI/media/av/#how-to-make-audio-and-video-accessible)
+* Some old-style images [in components](https://www.w3.org/WAI/fundamentals/components/)
 
-## WAI - new media resource
+## WAI – accessibility icon set
 **Effort: medium**<br>
-**Priority: medium-high**<br>
+**Priority: medium**<br>
 Contact: Shawn
 
-For [new media resource](https://wai-media-guide.netlify.com/design-develop/media/), develop conceptual images for each element (captions, transcript, etc.) and a few others listed in 2 comments of [conceptual images representing elements and other images...](https://github.com/w3c/wai-media-guide/issues/9)
+[Comm/Tanya icon set request](https://lists.w3.org/Archives/Team/w3t-comm/2019Oct/0179.html)
 
 ## W3C - spec stack
 
@@ -19,6 +19,9 @@ For [new media resource](https://wai-media-guide.netlify.com/design-develop/medi
 Contact: Judy
 
 [spec stack](https://www.w3.org/2004/10/RecsFigure-Smaller.png) &mdash; Update content and fix accessibility.
+
+## W3C – rainbow
+Contact: Judy
 
 ## WAI - components
 
