@@ -11,7 +11,7 @@ Background:
 Contact: Shawn<br>
 Status: First pass complete. pending next steps
 
-[Comm/Tanya icon set request](https://lists.w3.org/Archives/Team/w3t-comm/2019Oct/0179.html)
+[new Comm icon set request](https://lists.w3.org/Archives/Team/w3t-comm/2020Aug/0161.html), [old Comm/Tanya icon set request](https://lists.w3.org/Archives/Team/w3t-comm/2019Oct/0179.html) 
 
 ## W3C-wide images
 
