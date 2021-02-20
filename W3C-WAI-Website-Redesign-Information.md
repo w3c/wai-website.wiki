@@ -52,4 +52,4 @@ Additional contributors:
 * Norah Sinclair
 * Caleb Watson
 * W3C [Comm Team](https://www.w3.org/People/functions/comm)
-* W3C WAI Education and Outreach Working Group ([EOWG](https://www.w3.org/WAI/EO)) participants
+* W3C WAI Education and Outreach Working Group [(EOWG) participants](https://www.w3.org/groups/wg/eowg/participants)
