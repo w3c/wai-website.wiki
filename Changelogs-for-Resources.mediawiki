@@ -4,7 +4,7 @@ Changelogs are important for updating translations. Also, users might need to kn
 
 Therefore:
 * If a page has been translated, then
-** Publish a '''''detailed changelog''''' to help translators update their translation.
+** Publish a '''''detailed changelog''''' (with every change) to help translators update their translation.
 ** Include code changes, diffs, and whatever else will help translators make the change correctly and easily.
 ** [https://www.w3.org/WAI/media/av/changelog/#11-january-2021 example with translation notes]
 * If a page has '''not''' been translated:
