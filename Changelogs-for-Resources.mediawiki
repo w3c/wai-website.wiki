@@ -1,0 +1,14 @@
+''...this is a starter page - feel free to edit and add to it...''
+
+Changelogs are important for updating translations. Also, users might need to know of changes for other reasons, e.g., updating their internal training. Yet, changelogs can be tedious to do well.
+
+Therefore:
+* If a page has been translated, publish a '''''detailed changelog''''' to help translators update their translation. [https://www.w3.org/WAI/media/av/changelog/#11-january-2021 example with translation notes]
+* If a page has '''not''' been translated:
+** If there is low likelihood that people will need to know the changes,<br>then you don't have to do a changelog.
+** If people probably will want to know what changed,<br>then you should do a changelog.
+** Often these only need to list substantive changes, not things like minor corrections.
+** Sometimes pointing to GitHub diffs is helpful.
+
+
+
