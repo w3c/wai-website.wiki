@@ -7,6 +7,5 @@ Several pages with info on how to add/style/edit content for the new WAI homepag
 
 [DRAFT]
 * [[W3C WAI Website Redesign Information]]
-* [[Repository Anatomy for individual resources]]
 * [[Preparing Content]]
 * [[Content Code Snippets]]
