@@ -1,4 +1,4 @@
-**(updated 27 February)**
+**(updated 27 February 2018)**
 
 _Note: This does not replace specific GitHub issues &mdash; it's just a snapshot to help to see where we are right now._
 
